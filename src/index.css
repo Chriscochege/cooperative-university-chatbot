@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-cuk-green: #006400;
+  --color-cuk-gold: #FFD700;
+  --color-cuk-charcoal: #333333;
+  --color-cuk-gray: #F3F4F7;
+  --color-cuk-white: #FFFFFF;
+}
+
+.prose-cuk {
+  --tw-prose-body: var(--color-cuk-charcoal);
+  --tw-prose-headings: var(--color-cuk-green);
+  --tw-prose-links: var(--color-cuk-green);
+  --tw-prose-bold: var(--color-cuk-green);
+  --tw-prose-bullets: var(--color-cuk-green);
+}
+
+.prose-invert {
+  --tw-prose-body: var(--color-cuk-white);
+  --tw-prose-headings: var(--color-cuk-white);
+  --tw-prose-links: var(--color-cuk-gold);
+  --tw-prose-bold: var(--color-cuk-white);
+  --tw-prose-bullets: var(--color-cuk-gold);
+}
+
+body {
+  @apply font-sans text-cuk-charcoal bg-[#F9FAFB];
+}
+
+@keyframes cuk-loading {
+  0% {
+    transform: translateX(-110%);
+  }
+  50% {
+    transform: translateX(70%);
+  }
+  100% {
+    transform: translateX(210%);
+  }
+}
+
+/* Custom scrollbar for chat */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 100, 0, 0.1);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 100, 0, 0.2);
+}
